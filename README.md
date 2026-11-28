@@ -2,8 +2,8 @@
 
 ## Student Details
 
-- **Name:** Charan Reddy
-- **Roll Number:** 26000724
+- **Name:** S. Charan Reddy
+- **Roll Number:** N26V01A0293
 - **Section:** 4
 - **Branch:** Computer Science and Engineering (CSE)
 
